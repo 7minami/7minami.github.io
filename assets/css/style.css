@@ -96,7 +96,7 @@
         cursor: pointer;
       }
       .tab:hover { color: #2471A3; text-decoration: underline; }
-      .tab:focus-visible { outline: 1px solid #111111; outline-offset: 3px; }
+      .tab:focus-visible { outline: 1px solid #767676; outline-offset: 3px; }
       .tab[aria-selected="true"] {
         color: #2471A3;
         text-decoration: underline;
@@ -151,7 +151,7 @@
         color: #767676;
         text-decoration: none;
       }
-      a.chip:focus-visible { outline: 1px solid #111111; outline-offset: 3px; }
+      a.chip:focus-visible { outline: 1px solid #767676; outline-offset: 3px; }
       .chip-icon { display: inline-flex; align-items: center; line-height: 1; color: #767676; } .chip-icon svg { display: block; width: 20px; height: 20px; flex: none; }
       .chip-icon--instagram { color: #FF0069; }
       .chip-icon--xiaohongshu { color: #FF2442; }
