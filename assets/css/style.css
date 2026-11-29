@@ -264,7 +264,7 @@
 
 /* Work */
 .work-list { max-width: 640px; margin: 36px auto 56px; text-align: center; }
-.work-group-title { margin: 0 0 24px; font-size: 12px; font-weight: 400; letter-spacing: 0.02em; text-transform: uppercase; color: rgba(36, 113, 163, 0.6); }
+.work-group-title { margin: 0 0 24px; font-size: 16px; font-weight: 700; letter-spacing: 0.02em; text-transform: uppercase; color: rgba(36, 113, 163, 0.6); }
 .work-cover { display: block; width: 220px; max-width: 80%; height: auto; margin: 0 auto 24px; }
 .work-title { margin: 0 0 8px; font-size: 22px; font-weight: 400; letter-spacing: 0.04em; }
 .work-meta { margin: 0 0 16px; font-size: 14px; color: #777777; }
