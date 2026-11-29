@@ -31,7 +31,6 @@
       }
       .site-title {
         margin: 0;
-        font-family: Baskerville, "Times New Roman", serif;
         font-size: 40px;
         font-weight: 700;
         line-height: 1.15;
@@ -89,7 +88,6 @@
         border: none;
         padding: 4px 2px;
         font: inherit;
-        font-family: Baskerville, "Times New Roman", serif;
         font-size: 13px;
         font-weight: 700;
         letter-spacing: 0.02em;
