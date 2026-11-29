@@ -292,3 +292,11 @@
 .episode-meta { margin: 0 0 12px; font-size: 13px; color: #999999; }
 .episode-links { margin: 12px 0 0; font-size: 14px; }
 .episode-links a { color: #2471A3; }
+
+/* Projects */
+#panel-program .work-title,
+#panel-program .work-title a,
+#panel-program .work-meta,
+#panel-program .work-desc { color: #333333; }
+#panel-program .work-links a { color: #333333; }
+#panel-program a:visited { color: #999999; }
