@@ -256,6 +256,7 @@
 .more-link { margin: 28px auto 56px; max-width: 640px; text-align: center; font-size: 14px; }
 .post { max-width: 680px; margin: 0 auto; padding-top: 56px; }
 .post-title { margin: 0 0 8px; font-size: 26px; font-weight: 400; letter-spacing: 0.04em; text-align: center; color: #767676; }
+.post .post-title { font-weight: 700; }
 .post-meta { margin: 0 0 36px; text-align: center; font-size: 13px; color: #999999; }
 .post-body { font-size: 16px; line-height: 1.8; }
 .post-body h2, .post-body h3 { font-weight: 400; letter-spacing: 0.04em; }
