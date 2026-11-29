@@ -299,4 +299,5 @@
 #panel-program .work-meta,
 #panel-program .work-desc { color: #333333; }
 #panel-program .work-links a { color: #333333; }
-#panel-program a:visited { color: #999999; }
+#panel-program .work-title a:visited,
+#panel-program .work-links a:visited { color: #999999; }
