@@ -294,6 +294,7 @@
 .episode-links a { color: #2471A3; }
 
 /* Projects */
+#panel-program .work-list { text-align: left; }
 #panel-program .work-title,
 #panel-program .work-title a,
 #panel-program .work-meta,
