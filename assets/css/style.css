@@ -150,11 +150,11 @@
         align-items: center;
         justify-content: center;
         line-height: 1;
-        color: #111111;
+        color: #767676;
         text-decoration: none;
       }
       a.chip:focus-visible { outline: 1px solid #111111; outline-offset: 3px; }
-      .chip-icon { display: inline-flex; align-items: center; line-height: 1; color: #111111; } .chip-icon svg { display: block; width: 20px; height: 20px; flex: none; }
+      .chip-icon { display: inline-flex; align-items: center; line-height: 1; color: #767676; } .chip-icon svg { display: block; width: 20px; height: 20px; flex: none; }
       .chip-icon--instagram { color: #FF0069; }
       .chip-icon--xiaohongshu { color: #FF2442; }
       .chip-icon--youtube { color: #FF0000; }
@@ -252,12 +252,12 @@
 /* Blog */
 .post-list { list-style: none; margin: 36px auto 0; padding: 0; max-width: 640px; }
 .post-list li { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding: 10px 0; border-bottom: 1px solid #eeeeee; font-size: 15px; }
-.post-list a { color: #111111; text-decoration: none; }
+.post-list a { color: #767676; text-decoration: none; }
 .post-list a:hover { text-decoration: underline; }
 .post-date { flex: none; font-size: 13px; color: #999999; }
 .more-link { margin: 28px auto 56px; max-width: 640px; text-align: center; font-size: 14px; }
 .post { max-width: 680px; margin: 0 auto; padding-top: 56px; }
-.post-title { margin: 0 0 8px; font-size: 26px; font-weight: 400; letter-spacing: 0.04em; text-align: center; color: #111111; }
+.post-title { margin: 0 0 8px; font-size: 26px; font-weight: 400; letter-spacing: 0.04em; text-align: center; color: #767676; }
 .post-meta { margin: 0 0 36px; text-align: center; font-size: 13px; color: #999999; }
 .post-body { font-size: 16px; line-height: 1.8; }
 .post-body h2, .post-body h3 { font-weight: 400; letter-spacing: 0.04em; }
@@ -290,7 +290,7 @@
 .listen-links a { color: #2471A3; }
 .episode { margin: 0 0 40px; }
 .episode h3 { margin: 0 0 6px; font-size: 18px; }
-.episode h3 a { color: #111111; text-decoration: none; }
+.episode h3 a { color: #767676; text-decoration: none; }
 .episode h3 a:hover { text-decoration: underline; }
 .episode-meta { margin: 0 0 12px; font-size: 13px; color: #999999; }
 .episode-links { margin: 12px 0 0; font-size: 14px; }
