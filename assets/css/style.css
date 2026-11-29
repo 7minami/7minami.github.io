@@ -264,9 +264,9 @@
 
 /* Work */
 .work-list { max-width: 640px; margin: 36px auto 56px; text-align: center; }
-.work-group-title { margin: 0 0 24px; font-size: 16px; font-weight: 700; letter-spacing: 0.02em; text-transform: uppercase; color: rgba(36, 113, 163, 0.6); }
+.work-group-title { margin: 0 0 24px; font-size: 16px; font-weight: 700; letter-spacing: 0.02em; text-transform: uppercase; color: #333333; }
 .work-cover { display: block; width: 220px; max-width: 80%; height: auto; margin: 0 auto 24px; }
-.work-title { margin: 0 0 8px; font-size: 22px; font-weight: 400; letter-spacing: 0.04em; }
+.work-title { margin: 0 0 8px; font-size: 22px; font-weight: 400; letter-spacing: 0.04em; color: #333333; }
 .work-meta { margin: 0 0 16px; font-size: 14px; color: #777777; }
 .work-desc { margin: 0 0 16px; font-size: 15px; }
 .work-links { margin: 0; font-size: 14px; }
@@ -294,7 +294,6 @@
 .episode-links a { color: #2471A3; }
 
 /* Projects */
-#panel-program .work-list { text-align: left; }
 #panel-program .work-title,
 #panel-program .work-title a,
 #panel-program .work-meta,
