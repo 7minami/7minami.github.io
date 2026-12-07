@@ -3,6 +3,9 @@ layout: page
 title: Blog
 ---
 <style>
+.blog-layout { display: flex; align-items: flex-start; gap: 56px; max-width: 960px; margin: 0 auto; }
+.blog-main { flex: 1 1 auto; min-width: 0; }
+.blog-sidebar { flex: 0 0 240px; padding-top: 8px; }
 .timeline { list-style: none; margin: 36px auto 0; padding: 0 0 0 20px; max-width: 640px; border-left: 1px solid #dddddd; }
 .timeline-item { position: relative; padding: 0 0 28px 24px; }
 .timeline-dot { position: absolute; left: -25px; top: 8px; width: 9px; height: 9px; border-radius: 50%; background: #7AC7F5; }
@@ -13,23 +16,72 @@ title: Blog
 .timeline-excerpt { margin: 0; font-size: 14px; color: #777777; }
 .write-link { margin: 8px auto 56px; max-width: 640px; text-align: center; font-size: 14px; }
 .write-link a { color: #2471A3; }
+/* LINE BLOG 式右侧资料栏：圆形头像 + 名字 + 简介，无卡片边框、无底色 */
+.profile-avatar { display: block; width: 160px; height: 160px; margin: 8px auto 20px; border-radius: 50%; object-fit: cover; }
+.profile-name { margin: 0 0 8px; text-align: center; font-size: 22px; font-weight: 700; letter-spacing: 0.04em; color: #767676; }
+.profile-divider { width: 40px; margin: 16px auto; border: none; border-top: 1px solid #dddddd; }
+.profile-bio { margin: 0; font-size: 14px; line-height: 1.7; color: #777777; }
+.profile-bio-en { margin: 4px 0 0; font-size: 13px; line-height: 1.6; color: #999999; }
+.sidebar-block { margin-top: 36px; }
+.sidebar-title { margin: 0 0 12px; font-size: 15px; font-weight: 700; letter-spacing: 0.02em; color: #111111; }
+.sidebar-list { list-style: none; margin: 0; padding: 0; }
+.sidebar-list li { margin: 0 0 8px; font-size: 14px; line-height: 1.5; }
+.sidebar-list a { color: #767676; text-decoration: none; }
+.sidebar-list a:hover { text-decoration: underline; }
+.sidebar-date { font-size: 13px; color: #999999; }
+.archive-row { font-size: 14px; color: #777777; }
+@media (max-width: 640px) {
+  .blog-layout { flex-direction: column; gap: 0; }
+  .blog-main { width: 100%; }
+  .blog-sidebar { flex: none; width: 100%; order: -1; padding-top: 0; margin-bottom: 40px; }
+  .profile-avatar { width: 140px; height: 140px; }
+}
 </style>
-<section class="panel">
-  <h2 class="section-title">Blog</h2>
-  <p class="write-link"><a href="https://github.com/7minami/blog-drafts/new/main/_drafts?value=---%0Atitle%3A+%22%22%0Adate%3A+2026-11-26%0A---%0A%0A" title="在草稿仓新建一篇草稿（写完移到 _posts，再点 Actions 发布）">✎ 写文章</a></p>
-  {% if site.posts.size > 0 %}
-  <ol class="timeline">
-    {% for post in site.posts %}
-    <li class="timeline-item">
-      <span class="timeline-dot" aria-hidden="true"></span>
-      <p class="timeline-date">{{ post.date | date: "%Y-%m-%d" }}</p>
-      <h3 class="timeline-title"><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
-      {% if post.excerpt %}<p class="timeline-excerpt">{{ post.excerpt | strip_html | truncate: 120 }}</p>{% endif %}
-    </li>
-    {% endfor %}
-  </ol>
-  {% else %}
-  <p class="placeholder-note">还没有文章 — 点上面“写文章”去草稿仓写第一篇，时间线就从这里开始。</p>
-  {% endif %}
-  <p class="more-link"><a href="{{ "/" | relative_url }}">← 返回首页</a></p>
+<section class="panel blog-layout">
+  <div class="blog-main">
+    <h2 class="section-title">Blog</h2>
+    <p class="write-link"><a href="https://github.com/7minami/blog-drafts/new/main/_drafts?value=---%0Atitle%3A+%22%22%0Adate%3A+2026-11-26%0A---%0A%0A" title="在草稿仓新建一篇草稿（写完移到 _posts，再点 Actions 发布）">✎ 写文章</a></p>
+    {% if site.posts.size > 0 %}
+    <ol class="timeline">
+      {% for post in site.posts %}
+      <li class="timeline-item">
+        <span class="timeline-dot" aria-hidden="true"></span>
+        <p class="timeline-date">{{ post.date | date: "%Y-%m-%d" }}</p>
+        <h3 class="timeline-title"><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
+        {% if post.excerpt %}<p class="timeline-excerpt">{{ post.excerpt | strip_html | truncate: 120 }}</p>{% endif %}
+      </li>
+      {% endfor %}
+    </ol>
+    {% else %}
+    <p class="placeholder-note">还没有文章 — 点上面“写文章”去草稿仓写第一篇，时间线就从这里开始。</p>
+    {% endif %}
+    <p class="more-link"><a href="{{ "/" | relative_url }}">← 返回首页</a></p>
+  </div>
+  <aside class="blog-sidebar">
+    <div class="profile">
+      <!-- 临时头像：冰封的太阳；等她发真人实拍照片后替换 -->
+      <img class="profile-avatar" src="{{ '/assets/img/gelsevale-ice-sun-avatar.jpg' | relative_url }}" alt="G.elsevale">
+      <p class="profile-name">G.elsevale</p>
+      <hr class="profile-divider">
+      <p class="profile-bio">在梦之隅每天给世界发糖豆</p>
+      <p class="profile-bio-en">Handing the world a jelly bean a day, from a corner of dreams.</p>
+    </div>
+    <div class="sidebar-block">
+      <h3 class="sidebar-title">最新文章</h3>
+      <ul class="sidebar-list">
+        {% for post in site.posts limit: 10 %}
+        <li><a href="{{ post.url | relative_url }}">{{ post.title }}</a> <span class="sidebar-date">{{ post.date | date: "%Y-%m-%d" }}</span></li>
+        {% endfor %}
+      </ul>
+    </div>
+    <div class="sidebar-block">
+      <h3 class="sidebar-title">归档</h3>
+      <ul class="sidebar-list">
+        {% assign posts_by_month = site.posts | group_by_exp: "post", "post.date | date: '%Y 年 %-m 月'" %}
+        {% for group in posts_by_month %}
+        <li class="archive-row">{{ group.name }} · {{ group.items | size }} 篇</li>
+        {% endfor %}
+      </ul>
+    </div>
+  </aside>
 </section>
