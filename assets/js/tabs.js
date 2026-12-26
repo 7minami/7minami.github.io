@@ -32,8 +32,8 @@
           });
         });
 
-        // Default view: Elsewhere.
-        var defaultTab = document.getElementById('tab-elsewhere');
+        // Default view: About.
+        var defaultTab = document.getElementById('tab-intro');
         tabs.forEach(function (t) { t.tabIndex = t === defaultTab ? 0 : -1; });
       })();
     
